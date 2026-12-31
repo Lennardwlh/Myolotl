@@ -1,6 +1,6 @@
 # Myolotl
 
-Anatomie spielerisch lernen: sieben Körperbereiche, 3D-Modelle, Klinikfälle und sechs Minispiele. Testlauf für eine kleine Gruppe.
+Anatomie spielerisch lernen: sieben Körperbereiche, 3D-Modelle, Klinikfälle und drei Minispiele. Testlauf für eine kleine Gruppe.
 
 Die Seite besteht nur aus fertigen Dateien. `index.html` öffnen genügt nicht, sie braucht einen Webserver, zum Beispiel GitHub Pages.
 
