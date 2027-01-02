@@ -1765,7 +1765,7 @@ Object.assign(S, {
   'n-sur': { zus: 1, n: 'N. suralis', k: 'nerv', q: '568, 572', x: [['Verlauf', 'Mit der V. saphena parva hinter dem Malleolus lateralis'], ['Sensibel', 'Äußerer Fußrand']] },
   'a-dors': { n: 'A. dorsalis pedis', de: 'Fußrückenarterie', k: 'art', f: 'fv', q: '572–573', x: [['Herkunft', 'Endast der A. tibialis anterior'], ['Tasten', 'Auf dem Fußrücken, lateral der Sehne des M. extensor hallucis longus'], ['Untersuchung', 'Immer im Seitenvergleich']] },
   // Klinik
-  'c-supi': { n: 'Supinationstrauma', de: 'Umknicken nach außen', k: 'klin', f: 'fl', see: 'ltfa', q: '464, 507', x: [['Hergang', 'Der Fuß knickt supiniert um, oft aus der Plantarflexion heraus'], ['Warum dann', 'In Plantarflexion ist die knöcherne Führung des OSG am schwächsten'], ['Betroffen', 'Lig. talofibulare anterius und Lig. calcaneofibulare'], ['Begünstigt durch', 'Schwache Pronatoren']] },
+  'c-supt': { n: 'Supinationstrauma', de: 'Umknicken nach außen', k: 'klin', f: 'fl', see: 'ltfa', q: '464, 507', x: [['Hergang', 'Der Fuß knickt supiniert um, oft aus der Plantarflexion heraus'], ['Warum dann', 'In Plantarflexion ist die knöcherne Führung des OSG am schwächsten'], ['Betroffen', 'Lig. talofibulare anterius und Lig. calcaneofibulare'], ['Begünstigt durch', 'Schwache Pronatoren']] },
   'c-test': { n: 'Schublade und Talar Tilt', de: 'Bandtests am OSG', k: 'klin', f: 'fl', see: 'lcf', x: [['Vordere Schublade', 'Ferse gegen den Unterschenkel nach vorn ziehen: prüft das Lig. talofibulare anterius', 'rez'], ['Talar Tilt', 'Ferse nach innen kippen: prüft vor allem das Lig. calcaneofibulare', 'rez']] },
   'c-ottawa': { n: 'Ottawa Ankle Rules', de: 'Wann röntgen?', k: 'klin', f: 'fl', see: 'mall-lat', x: [['Knöchel', 'Druckschmerz an Hinterkante (untere 6 cm) oder Spitze eines Malleolus', 'ott'], ['Mittelfuß', 'Druckschmerz an der Basis des Os metatarsi V oder am Os naviculare', 'ott'], ['Belastung', 'Vier Schritte sind direkt danach und in der Notaufnahme nicht möglich', 'ott']] },
   'c-synd': { n: 'Syndesmosenverletzung', de: 'Sprengung der Malleolengabel', k: 'klin', f: 'fv', see: 'ltiba', q: '464', x: [['Hergang', 'Der Unterschenkel dreht sich gewaltsam, während der Fuß feststeht'], ['Folge', 'Riss der Syndesmosenbänder, die Gabel weicht auseinander']] },
@@ -1911,16 +1911,16 @@ LESSONS.push(
     { t: 'd3', id: 'a-tibp', view: 'medial', q: 'Finde die A. tibialis posterior', tip: 'Sie zieht hinter dem Innenknöchel zur Fußsohle.' },
     { t: 'tf', id: 'a-dors', q: 'Die A. dorsalis pedis ist die Fortsetzung der A. tibialis posterior.', a: false, why: 'Sie setzt die A. tibialis anterior fort. Die A. tibialis posterior zieht zur Fußsohle.' }
   ] },
-  { id: 'A12', u: 's7', t: 'Umgeknickt', intro: ['c-supi', 'c-test', 'c-ottawa', 'c-synd', 'c-weber'], tasks: [
-    { t: 'case', id: 'c-supi', c: 'Beim Volleyball landet eine Spielerin mit gestrecktem Fuß auf dem Fuß der Gegnerin und knickt nach außen um. Sie hat Schmerzen vor und unter dem Außenknöchel.', q: 'Welches Band ist am wahrscheinlichsten verletzt?', a: 'Lig. talofibulare anterius', o: ['Lig. deltoideum', 'Lig. talofibulare posterius', 'Pfannenband'], why: 'Supination aus der Plantarflexion trifft zuerst das vordere Außenband.' },
-    { t: 'mc', id: 'c-supi', q: 'Warum passiert das Umknicken so oft aus der Plantarflexion?', a: 'Der schmale hintere Teil der Trochlea führt schlecht', o: ['Die Syndesmosenbänder sind dann maximal gespannt', 'Der breite vordere Teil der Trochlea blockiert', 'Das Lig. deltoideum ist dann gerissen'] },
+  { id: 'A12', u: 's7', t: 'Umgeknickt', intro: ['c-supt', 'c-test', 'c-ottawa', 'c-synd', 'c-weber'], tasks: [
+    { t: 'case', id: 'c-supt', c: 'Beim Volleyball landet eine Spielerin mit gestrecktem Fuß auf dem Fuß der Gegnerin und knickt nach außen um. Sie hat Schmerzen vor und unter dem Außenknöchel.', q: 'Welches Band ist am wahrscheinlichsten verletzt?', a: 'Lig. talofibulare anterius', o: ['Lig. deltoideum', 'Lig. talofibulare posterius', 'Pfannenband'], why: 'Supination aus der Plantarflexion trifft zuerst das vordere Außenband.' },
+    { t: 'mc', id: 'c-supt', q: 'Warum passiert das Umknicken so oft aus der Plantarflexion?', a: 'Der schmale hintere Teil der Trochlea führt schlecht', o: ['Die Syndesmosenbänder sind dann maximal gespannt', 'Der breite vordere Teil der Trochlea blockiert', 'Das Lig. deltoideum ist dann gerissen'] },
     { t: 'mc', id: 'c-test', e: 'rez', q: 'Welches Band prüft die vordere Schublade am Sprunggelenk?', a: 'Lig. talofibulare anterius', o: ['Lig. calcaneofibulare', 'Lig. deltoideum', 'Lig. tibiofibulare posterius'] },
     { t: 'case', id: 'c-synd', c: 'Ein Skifahrer steckt mit dem Schuh fest, der Körper dreht sich weiter. Er hat Schmerzen vorn zwischen Tibia und Fibula, knapp über dem Gelenk.', q: 'Woran denkst du?', a: 'Riss der Syndesmose', o: ['Riss des Pfannenbands', 'Ruptur der Achillessehne', 'Plantarer Fersensporn'], why: 'Eine gewaltsame Drehung bei feststehendem Fuß kann die Malleolengabel sprengen.' },
     { t: 'mc', id: 'c-weber', q: 'Bei welcher Weber-Fraktur ist die Syndesmose immer gerissen?', a: 'Weber C', o: ['Weber A', 'Weber B', 'Bei keiner'] },
     { t: 'pair', q: 'Verbinde Fraktur und Höhe', p: [['Weber A', 'unterhalb der Syndesmose'], ['Weber B', 'auf Höhe der Syndesmose'], ['Weber C', 'oberhalb der Syndesmose']] },
     { t: 'mc', id: 'c-ottawa', e: 'ott', q: 'Welcher Befund spricht nach den Ottawa-Regeln für ein Röntgenbild?', a: 'Druckschmerz an der Spitze des Malleolus lateralis', o: ['Schwellung und Bluterguss vor dem Außenknöchel', 'Schmerz beim Prüfen der vorderen Schublade', 'Umknicken schon zum zweiten Mal in einem Jahr'] },
     { t: 'case', id: 'c-ottawa', e: 'ott', c: 'Nach dem Umknicken kann ein Patient humpelnd acht Schritte gehen. Beide Knöchel sind nicht druckschmerzhaft, aber der Druck auf die Basis des 5. Mittelfußknochens tut stark weh.', q: 'Was sagen die Ottawa-Regeln?', a: 'Fuß röntgen', o: ['Kein Röntgen nötig, er kann gehen', 'Nur das Knie röntgen', 'Erst nach sechs Wochen röntgen'], why: 'Druckschmerz an der Basis des Os metatarsi V reicht bei Mittelfußschmerz aus.' },
-    { t: 'tf', id: 'c-supi', q: 'Schwache Mm. fibulares erhöhen das Risiko für ein Supinationstrauma.', a: true, why: 'Sie sind die wichtigsten Pronatoren und halten dagegen.' }
+    { t: 'tf', id: 'c-supt', q: 'Schwache Mm. fibulares erhöhen das Risiko für ein Supinationstrauma.', a: true, why: 'Sie sind die wichtigsten Pronatoren und halten dagegen.' }
   ] },
   { id: 'A13', u: 's7', t: 'Sehne, Nerv und Ferse', intro: ['c-achill', 'c-tts', 'c-komp', 'c-ferse', 'c-form'], tasks: [
     { t: 'case', id: 'c-achill', c: 'Beim Sprint hört ein 45-Jähriger einen Knall und spürt einen Schlag in der Wade. Auf Zehenspitzen stehen kann er nicht mehr.', q: 'Was ist passiert?', a: 'Riss der Achillessehne', o: ['Riss des Lig. calcaneofibulare', 'Tarsaltunnelsyndrom', 'Weber-A-Fraktur'] },
@@ -1948,7 +1948,7 @@ const ORAL_OSG = [
   { q: 'Wie hängen die Lage einer Sehne zu den beiden Gelenkachsen und ihre Wirkung zusammen? Nenn Beispiele.', f: ['k-achsen', 'k-pf', 'k-inv', 'k-ev'], u: 's5' },
   { q: 'Was zieht durch den Canalis malleolaris, und was passiert, wenn es dort eng wird?', f: ['k-tunnel', 'c-tts'], u: 's6' },
   { q: 'Wo tastest du die Fußpulse, und aus welchen Arterien stammen sie?', f: ['a-dors', 'a-tibp'], u: 's6' },
-  { q: 'Ein Patient ist beim Sport umgeknickt. Welche Bänder sind gefährdet, und warum gerade in dieser Fußstellung?', f: ['c-supi', 'ltfa', 'lcf', 'trochlea'], u: 's7' },
+  { q: 'Ein Patient ist beim Sport umgeknickt. Welche Bänder sind gefährdet, und warum gerade in dieser Fußstellung?', f: ['c-supt', 'ltfa', 'lcf', 'trochlea'], u: 's7' },
   { q: 'Erklär die Weber-Einteilung und welche Rolle die Syndesmose dabei spielt.', f: ['c-weber', 'j-gabel', 'ltiba'], u: 's7' },
   { q: 'Woran erkennst du eine Achillessehnenruptur, und wo reißt die Sehne meistens?', f: ['c-achill', 'achil'], u: 's7' }
 ];
@@ -3052,7 +3052,7 @@ Object.assign(S, {
   'z-med': { n: 'Hautgebiet des N. medianus', k: 'nerv', f: 'dr', q: '374–375, 399, 401', x: [['Palmar', 'Radiale dreieinhalb Finger'], ['Dorsal', 'Endbereiche von Zeige- und Mittelfinger und radiale Hälfte des Ringfingers'], ['Autonomgebiet', 'Fingerkuppen']] },
   'z-uln': { n: 'Hautgebiet des N. ulnaris', k: 'nerv', f: 'dr', q: '372–373, 399, 401', x: [['Palmar', 'Kleinfinger und ulnare Hälfte des Ringfingers'], ['Dorsal', 'Klein- und Ringfinger, dazu die ulnare Hälfte des Mittelfingers bis zum Mittelgelenk'], ['Autonomgebiet', 'Kleinfinger']] },
   'z-rad': { n: 'Hautgebiet des N. radialis', k: 'nerv', f: 'ds', q: '371, 399', x: [['Dorsal', 'Radialer Handrücken, Zeige- und Mittelfinger bis etwa zum Mittelgelenk'], ['Autonomgebiet', 'Zwischen Daumen und Zeigefinger']] },
-  'k-auto': { n: 'Autonomgebiet', k: 'konz', f: 'dr', see: 'z-med', q: '399', x: [['Was', 'Hautstelle mit besonders vielen Fühlern eines einzigen Nervs'], ['Nutzen', 'Ein Ausfall macht sich hier zuerst bemerkbar'], ['Prüfen', 'Zeigefingerkuppe, Kleinfinger, Haut zwischen Daumen und Zeigefinger']] },
+  'k-autog': { n: 'Autonomgebiet', k: 'konz', f: 'dr', see: 'z-med', q: '399', x: [['Was', 'Hautstelle mit besonders vielen Fühlern eines einzigen Nervs'], ['Nutzen', 'Ein Ausfall macht sich hier zuerst bemerkbar'], ['Prüfen', 'Zeigefingerkuppe, Kleinfinger, Haut zwischen Daumen und Zeigefinger']] },
   'a-aps': { n: 'Arcus palmaris superficialis', de: 'Oberflächlicher Hohlhandbogen', k: 'art', f: 'dm', q: '356, 402', x: [['Hauptzufluss', 'A. ulnaris'], ['Lage', 'Unter der Palmaraponeurose, auf den Beugesehnen'], ['Äste', 'Aa. digitales palmares communes'], ['Varianten', 'Gleich starke Zuflüsse aus A. radialis und A. ulnaris hat er nur in 37 %']] },
   'a-app': { n: 'Arcus palmaris profundus', de: 'Tiefer Hohlhandbogen', k: 'art', f: 'dv', q: '356, 403', x: [['Hauptzufluss', 'A. radialis, deren Endast er ist'], ['Lage', 'Unter den Beugesehnen auf den Mittelhandknochen']] },
   'k-aryh': { n: 'A. radialis an der Hand', k: 'konz', f: 'do', see: 'a-rad', q: '399, 403, 406', x: [['Puls', 'Radial neben der Sehne des M. flexor carpi radialis'], ['Weg', 'Durch die Tabatière zum Handrücken, dann in die Tiefe der Hohlhand'], ['Klinik', 'Zugang erster Wahl für den Herzkatheter, weil sie oberflächlich liegt']] },
@@ -3269,13 +3269,13 @@ LESSONS.push(
     { t: 'mc', id: 'k-aryh', q: 'Welche Sehne hilft dir, den Radialispuls zu finden?', a: 'M. flexor carpi radialis', o: ['M. palmaris longus', 'M. flexor carpi ulnaris', 'M. flexor digitorum superficialis'], hint: 'Beug das Handgelenk leicht gegen Widerstand und such die radiale Sehne.' },
     { t: 'tf', id: 'k-tab', q: 'M. abductor pollicis longus und M. extensor pollicis brevis bilden zusammen die palmare Wand der Tabatière.', a: true, why: 'Beide laufen auch gemeinsam durch das 1. Sehnenfach.' }
   ] },
-  { id: 'M16', u: 'x7', t: 'Haut und Nerven', intro: ['n-dpm', 'k-rthen', 'z-med', 'z-uln', 'z-rad', 'k-auto'], tasks: [
+  { id: 'M16', u: 'x7', t: 'Haut und Nerven', intro: ['n-dpm', 'k-rthen', 'z-med', 'z-uln', 'z-rad', 'k-autog'], tasks: [
     { t: 'find', fig: 'dr', id: 'z-med', q: 'Handfläche: Tippe auf das Hautgebiet des N. medianus' },
     { t: 'find', fig: 'ds', id: 'z-rad', q: 'Handrücken: Tippe auf das Hautgebiet des N. radialis' },
     { t: 'mc', id: 'z-med', q: 'Welcher Finger wird palmar von zwei Nerven versorgt?', a: 'Der Ringfinger', o: ['Der Mittelfinger', 'Der Kleinfinger', 'Der Daumen'], hint: 'Dreieinhalb plus eineinhalb.' },
     { t: 'mark', fig: 'dl', id: 'n-dpm', o: ['Nn. digitales palmares', 'R. superficialis nervi ulnaris', 'R. superficialis nervi radialis', 'R. profundus nervi ulnaris'] },
     { t: 'mc', id: 'z-med', q: 'Welcher Nerv versorgt die Haut auf der Rückseite der Zeigefingerkuppe?', a: 'N. medianus', o: ['N. radialis', 'N. ulnaris', 'N. musculocutaneus'], hint: 'Der palmare Nerv greift am Fingerende auf die Rückseite über.' },
-    { t: 'mc', id: 'k-auto', q: 'Wo prüfst du das Gefühl des N. radialis am sichersten?', a: 'Am Handrücken neben dem Daumen', o: ['An der Kuppe des Zeigefingers', 'An der Außenkante des Kleinfingers', 'In der Mitte der Hohlhand'], hint: 'Such die Stelle, die ihm fast allein gehört.' },
+    { t: 'mc', id: 'k-autog', q: 'Wo prüfst du das Gefühl des N. radialis am sichersten?', a: 'Am Handrücken neben dem Daumen', o: ['An der Kuppe des Zeigefingers', 'An der Außenkante des Kleinfingers', 'In der Mitte der Hohlhand'], hint: 'Such die Stelle, die ihm fast allein gehört.' },
     { t: 'mc', id: 'k-rthen', q: 'Worauf achtet der Chirurg beim Spalten des Retinaculum besonders?', a: 'Auf den variablen Abgang des R. thenaris', o: ['Auf den Verlauf der A. radialis im Tunnel', 'Auf den R. profundus nervi radialis', 'Auf die Sehne des M. extensor pollicis longus'], hint: 'In knapp einem Viertel der Fälle zieht ein kleiner Ast mitten durch das Band.' },
     { t: 'pair', q: 'Verbinde Hautstelle und Nerv', p: [['Kleinfinger', 'N. ulnaris'], ['Zeigefingerkuppe', 'N. medianus'], ['Handrücken am Daumen', 'N. radialis'], ['Außenseite des Unterarms', 'N. musculocutaneus']], hint: 'Fang mit dem Musikantenknochen an.' },
     { t: 'tf', id: 'z-uln', q: 'Am Handrücken reicht das Gebiet des N. ulnaris bis zur Hälfte des Mittelfingers.', a: true, why: 'Dorsal versorgt er zweieinhalb Finger bis etwa zum Mittelgelenk, palmar nur eineinhalb.' }
@@ -3338,7 +3338,7 @@ const ORAL_HND = [
   { q: 'Erklär mir die Funktion der Mm. lumbricales und interossei.', f: ['lumb', 'iod', 'iop', 'k-fein'], u: 'x5' },
   { q: 'Welche Sehnen laufen in welchem Sehnenfach?', f: ['k-faecher', 'rext'], u: 'x6' },
   { q: 'Beschreib die Tabatière und ihre klinische Bedeutung.', f: ['k-tab', 'c-kahn', 'k-aryh'], u: 'x6' },
-  { q: 'Welche Hautgebiete der Hand gehören zu welchem Nerv?', f: ['z-med', 'z-uln', 'z-rad', 'k-auto'], u: 'x7' },
+  { q: 'Welche Hautgebiete der Hand gehören zu welchem Nerv?', f: ['z-med', 'z-uln', 'z-rad', 'k-autog'], u: 'x7' },
   { q: 'Ein Patient wacht nachts mit kribbelnden Fingern auf. Wie gehst du vor, was erwartest du?', f: ['c-kts', 'k-rpalm', 'k-rthen'], u: 'x8' },
   { q: 'Vergleich Krallenhand, Schwurhand und Fallhand.', f: ['c-krall', 'c-schwur', 'c-radh'], u: 'x8' },
   { q: 'Wie unterscheidest du eine Dupuytren-Kontraktur von einer Krallenhand?', f: ['c-dup', 'c-krall'], u: 'x8' }
@@ -5044,10 +5044,16 @@ function renderTbar() {
 
 /* ===================== Zustand ===================== */
 const KEY = 'myolotl-v1';
-const def = () => ({ xp: 0, streak: 0, last: '', goal: 50, day: '', dxp: 0, done: {}, seen: {}, cards: {}, sound: true, unlock: false, c: 0, n: 0, entered: false, srs: {}, view: 'auto', ex: [], exam: '', exk: 's', t: 0, rs: 0, ch: 'knie', v: 14 });
+const def = () => ({ xp: 0, streak: 0, last: '', goal: 50, day: '', dxp: 0, done: {}, seen: {}, cards: {}, sound: true, unlock: false, c: 0, n: 0, entered: false, srs: {}, view: 'auto', ex: [], exam: '', exk: 's', t: 0, rs: 0, ch: 'knie', v: 15 });
 let ST = def();
 // Seit Stand 14 sind große Lektionen geteilt: Wer die ganze Lektion geschafft hat, hat auch den zweiten Teil geschafft
-const mig = s => { if (!s || (s.v || 0) >= 14) return s; s.done = s.done || {}; Object.entries(SPLITOF).forEach(([b, a]) => { if (s.done[a] && !s.done[b]) s.done[b] = { ...s.done[a] }; }); s.v = 14; return s; };
+const mig = s => {
+  if (!s || (s.v || 0) >= 15) return s; s.done = s.done || {};
+  if ((s.v || 0) < 14) Object.entries(SPLITOF).forEach(([b, a]) => { if (s.done[a] && !s.done[b]) s.done[b] = { ...s.done[a] }; });
+  // Zwei Karten hatten dieselbe Kennung wie eine andere: Lernstand auf die neue Kennung mitnehmen
+  [['A12', 'c-supi', 'c-supt', 'E16'], ['M16', 'k-auto', 'k-autog', 'R9']].forEach(([l, alt, neu, l2]) => { if (!s.done[l]) return; ['seen', 'srs', 'cards'].forEach(k => { const o = s[k]; if (!o || o[alt] == null) return; if (o[neu] == null) o[neu] = typeof o[alt] === 'object' ? { ...o[alt] } : o[alt]; if (!s.done[l2]) delete o[alt]; }); });
+  s.v = 15; return s;
+};
 function load(data) {
   try { const r = localStorage.getItem(KEY); if (r) ST = Object.assign(def(), mig(JSON.parse(r))); } catch (e) { }
   if (data && data.ST) ST = Object.assign(def(), mig(data.ST));
